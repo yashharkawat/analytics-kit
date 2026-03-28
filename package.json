@@ -1,0 +1,26 @@
+{
+  "name": "analytics-kit",
+  "version": "1.0.0",
+  "description": "Reusable PostHog analytics wrapper for Next.js apps",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --external react --external next",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "next": ">=14"
+  },
+  "dependencies": {
+    "posthog-js": "^1"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "react": "^19",
+    "next": "^15",
+    "tsup": "^8",
+    "typescript": "^5"
+  }
+}
